@@ -3050,7 +3050,40 @@
       "verified_at": "2026-11-25",
       "last_checked": "2026-11-25",
       "description": "Christmas edition of the Downtown Newmarket TCG & Toy Show. The organizer's OnTreasure listing (opened November 25, 2026) confirms Saturday December 12, 2026 in Newmarket. The venue, hours, admission and table prices were not readable on the page; the November 14 edition was at The Collective Union Venue, 425 Davis Drive, but that is not confirmed for this date."
+    },
+    {
+      "id": "nostalgia-fest-collectors-clash-mississauga-2026-12-12",
+      "title": "Nostalgia Fest × Collectors Clash · Christmas TCG Market at Square One",
+      "organizer": "Nostalgia Fest × Collectors Clash",
+      "city": "Mississauga",
+      "province": "Ontario",
+      "venue": "Square One Event Hall",
+      "address": "",
+      "venue_pending": false,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "start_time": "11:00",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "",
+      "source_url": "https://www.eventbrite.com/e/nostalgia-fest-collectors-clash-free-christmas-tcg-market-at-square-one-tickets-2005562164422",
+      "verified_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "event_status": "Scheduled",
+      "description": "Free Christmas TCG market run jointly by Nostalgia Fest and Collectors Clash. The organizer's Eventbrite listing (seen in Eventbrite's York TCG search on November 30, 2026; the event page itself could not be opened) gives Saturday December 12, 2026, 11 am, at Square One Event Hall, Mississauga, and 'FREE' in its title. Closing time, exact address, which card games are sold and table prices are not yet confirmed.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
     }
   ],
-  "catalogue_revision": "2026-11-30-1"
+  "catalogue_revision": "2026-11-30-2"
 }
