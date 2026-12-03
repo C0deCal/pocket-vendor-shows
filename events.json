@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1442,7 +1442,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "csc-anniversary-mississauga-2026-12-04",
@@ -1468,7 +1468,7 @@
       "vendor_url": "https://csceventhq.com/vendor-application/",
       "source_url": "https://www.eventbrite.ca/e/join-us-at-the-tcg-sports-collectibles-csc-anniversary-show-tickets-2004662850550",
       "verified_at": "2026-11-18",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "Free parking",
@@ -1692,7 +1692,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "card-yard-mississauga-dixie-2026-12-19",
@@ -1809,7 +1809,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -1882,7 +1882,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2165,7 +2165,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2289,7 +2289,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-11-20",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2391,7 +2391,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2425,7 +2425,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2459,7 +2459,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2656,7 +2656,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "id": "nace-mississauga-2026-12-19",
       "title": "NACE · Grand Victorian Card Show · December",
       "organizer": "North American Card Exchange",
@@ -2742,7 +2742,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "collectors-clash-vaughan-2026-11-29",
@@ -2808,7 +2808,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2844,7 +2844,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2878,7 +2878,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2913,7 +2913,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -2980,7 +2980,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-11-20",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -3085,5 +3085,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-02-2"
+  "catalogue_revision": "2026-12-03-1"
 }
