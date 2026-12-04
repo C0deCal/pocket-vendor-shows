@@ -2946,7 +2946,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "venue_pending": false
     },
     {
@@ -3075,7 +3075,7 @@
       "vendor_url": "",
       "source_url": "https://www.eventbrite.com/e/nostalgia-fest-collectors-clash-free-christmas-tcg-market-at-square-one-tickets-2005562164422",
       "verified_at": "2026-11-30",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "event_status": "Scheduled",
       "description": "Free Christmas TCG market run jointly by Nostalgia Fest and Collectors Clash. The organizer's Eventbrite listing (seen in Eventbrite's York TCG search on November 30, 2026; the event page itself could not be opened) gives Saturday December 12, 2026, 11 am, at Square One Event Hall, Mississauga, and 'FREE' in its title. Closing time, exact address, which card games are sold and table prices are not yet confirmed.",
       "daily_hours": [],
@@ -3083,7 +3083,40 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false
+    },
+    {
+      "id": "hobbyverse-markham-2027-01-16",
+      "title": "HobbyVerse · New Year's Edition",
+      "organizer": "HobbyVerse Expo",
+      "city": "Markham",
+      "province": "Ontario",
+      "venue": "WePlay Centre",
+      "address": "",
+      "venue_pending": false,
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "start_time": "11:00",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Mixed"
+      ],
+      "admission_cents": -1,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "",
+      "source_url": "https://www.eventbrite.com/e/hobbyverse-expo-new-years-edition-tickets-2005791659849",
+      "verified_at": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "event_status": "Scheduled",
+      "description": "HobbyVerse Expo's New Year's card and collectibles day. The organizer's Eventbrite listing \"HobbyVerse Expo New Years Edition\" (event 2005791659849, marked 'Just added' in Eventbrite's York TCG search on December 3, 2026; the event page itself could not be opened) gives Saturday January 16, 2027, 11 am, at Weplay Centre, Markham. Closing time, admission, address and table prices are not yet confirmed; earlier HobbyVerse shows at WePlay Centre were at 100 Clegg Road. Check the organizer before going.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-03-1"
+  "catalogue_revision": "2026-12-03-2"
 }
