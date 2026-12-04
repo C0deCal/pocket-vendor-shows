@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1442,7 +1442,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "csc-anniversary-mississauga-2026-12-04",
@@ -1468,7 +1468,7 @@
       "vendor_url": "https://csceventhq.com/vendor-application/",
       "source_url": "https://www.eventbrite.ca/e/join-us-at-the-tcg-sports-collectibles-csc-anniversary-show-tickets-2004662850550",
       "verified_at": "2026-11-18",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "Free parking",
@@ -1511,7 +1511,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-11-22"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "ancaster-nostalgia-vintage-toy-show-2026-12-06",
@@ -1586,7 +1586,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-11-25"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "ancaster-toy-collectibles-expo-2026-12-13",
@@ -1659,7 +1659,8 @@
       "popularity": "Unknown",
       "popularity_note": "",
       "popularity_source_url": "",
-      "demand_history": []
+      "demand_history": [],
+      "last_checked": "2026-12-04"
     },
     {
       "id": "collectfinity-vaughan-2026-12-19",
@@ -1692,7 +1693,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "card-yard-mississauga-dixie-2026-12-19",
@@ -1724,7 +1725,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-11-22",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -1809,7 +1810,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -1882,7 +1883,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2165,7 +2166,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2289,7 +2290,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2391,7 +2392,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2425,7 +2426,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2459,7 +2460,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2656,7 +2657,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "id": "nace-mississauga-2026-12-19",
       "title": "NACE · Grand Victorian Card Show · December",
       "organizer": "North American Card Exchange",
@@ -2742,7 +2743,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "collectors-clash-vaughan-2026-11-29",
@@ -2808,7 +2809,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2844,7 +2845,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2913,7 +2914,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -2980,7 +2981,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "venue_pending": false
     },
     {
@@ -3014,7 +3015,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.ontreasure.com/events/hobby-con-vaughan-night-market-december-8-12082026",
       "verified_at": "2026-11-25",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-12-04",
       "description": "A Tuesday-evening trading-card night market. HobbyCon's OnTreasure listing \"HOBBY CON VAUGHAN NIGHT MARKET DECEMBER 8\" (opened November 25, 2026) confirms Tuesday December 8, 2026 in Vaughan. The venue, hours, admission and table prices were not readable on the page; HobbyCon's November 3 Vaughan night market was at Venu Event Space, 4-9 pm, but that is not confirmed for this date, so check with the organizer."
     },
     {
@@ -3116,7 +3117,74 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false
+    },
+    {
+      "province": "Ontario",
+      "venue": "Venue TBA",
+      "address": "",
+      "venue_pending": true,
+      "start_time": "",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "admission_cents": -1,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "verified_at": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "event_status": "Scheduled",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false,
+      "id": "hobby-con-oakville-2026-12-13",
+      "title": "HobbyCon · Oakville · December",
+      "organizer": "HobbyCon",
+      "city": "Oakville",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "vendor_url": "https://hobbyconevents.com/vendor-application",
+      "source_url": "https://www.ontreasure.com/events/hobby-con-oakville-december-13-12132026",
+      "description": "A trading-card and collectibles show. HobbyCon's OnTreasure listing \"HOBBY CON OAKVILLE DECEMBER 13\" (seen in OnTreasure's Ontario event list on December 4, 2026) confirms Sunday December 13, 2026 in Oakville; the event page itself could not be opened, so venue, hours, admission and table prices are not confirmed. Card-show directories (TCDB, sportscardsnearme) list Era Event Venue, 2496 Bristol Circle, 10 am-4 pm, where HobbyCon's November 22 Oakville show was held. Check with the organizer before going."
+    },
+    {
+      "province": "Ontario",
+      "venue": "Venue TBA",
+      "address": "",
+      "venue_pending": true,
+      "start_time": "",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "admission_cents": -1,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "verified_at": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "event_status": "Scheduled",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false,
+      "id": "mississauga-christmas-tcg-market-2026-12-19",
+      "title": "Mississauga Christmas TCG Market",
+      "organizer": "",
+      "city": "Mississauga",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "categories": [
+        "Mixed"
+      ],
+      "vendor_url": "",
+      "source_url": "https://www.ontreasure.com/events/mississauga-christmas-tcg-market-12192026",
+      "description": "A Christmas trading-card market. The OnTreasure listing \"Mississauga Christmas Tcg Market\" (seen in OnTreasure's Ontario event list on December 4, 2026) confirms Saturday December 19, 2026 in Mississauga; the event page could not be opened, so the organizer, venue, hours, admission and table prices are not confirmed. Directories disagree on the venue (sportscardsnearme: Ace Active Zone; cardshows.gg: 7093 Torbram Rd, Unit 5) and list 10 am-5 pm. Check with the organizer before going."
     }
   ],
-  "catalogue_revision": "2026-12-03-2"
+  "catalogue_revision": "2026-12-04-1"
 }
