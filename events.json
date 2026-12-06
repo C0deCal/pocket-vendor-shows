@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1511,7 +1511,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-04"
+      "last_checked": "2026-12-06"
     },
     {
       "id": "ancaster-nostalgia-vintage-toy-show-2026-12-06",
@@ -1586,7 +1586,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-04"
+      "last_checked": "2026-12-06"
     },
     {
       "id": "ancaster-toy-collectibles-expo-2026-12-13",
@@ -1627,9 +1627,9 @@
       "organizer": "HobbyCon",
       "city": "Markham",
       "province": "Ontario",
-      "venue": "Venue to be announced",
-      "address": "",
-      "venue_pending": true,
+      "venue": "New Jaasmin Banquet Hall and Convention Centre",
+      "address": "90 Nolan Court, Markham, ON L3R 4L9",
+      "venue_pending": false,
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
       "start_time": "16:00",
@@ -1644,11 +1644,11 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "vendor_url": "https://hobbyconevents.com/vendor-application",
-      "source_url": "https://hobbyconevents.com/events-schedule",
+      "source_url": "https://www.ontreasure.com/events/hobby-con-markham-night-market-december-17-12172026",
       "schedule_poster_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1024,fit=crop/mjE7OXWJovtG6qa9/6ee637da-4570-4864-b6dc-94b9b28c2bc7-y45JZnqgDVX5sFLr.jpeg",
-      "verified_at": "2026-10-20",
+      "verified_at": "2026-12-06",
       "event_status": "Scheduled",
-      "description": "An evening of trading cards and collectibles in Markham. The organizer has announced the date and 4–9 pm hours; the venue and street address are still to be announced. Use the vendor application to request this date. Table prices, availability and booking opening date are not published.",
+      "description": "An evening of trading cards and collectibles in Markham. HobbyCon's schedule poster gives Thursday December 17, 4–9 pm; HobbyCon's OnTreasure listing \"HOBBY CON MARKHAM NIGHT MARKET DECEMBER 17\" (checked December 6, 2026) names the venue as New Jaasmin Banquet Hall, where HobbyCon's earlier Markham night markets were held (90 Nolan Court). Use the vendor application to request this date. Table prices, availability and booking opening date are not published.",
       "daily_hours": [],
       "parking": "Free parking",
       "setup_time": "",
@@ -1660,7 +1660,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-04"
+      "last_checked": "2026-12-06"
     },
     {
       "id": "collectfinity-vaughan-2026-12-19",
@@ -1693,7 +1693,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05"
+      "last_checked": "2026-12-06"
     },
     {
       "id": "card-yard-mississauga-dixie-2026-12-19",
@@ -1725,7 +1725,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -1810,7 +1810,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05"
+      "last_checked": "2026-12-06"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -2392,7 +2392,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2657,7 +2657,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "id": "nace-mississauga-2026-12-19",
       "title": "NACE · Grand Victorian Card Show · December",
       "organizer": "North American Card Exchange",
@@ -2743,7 +2743,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05"
+      "last_checked": "2026-12-06"
     },
     {
       "id": "collectors-clash-vaughan-2026-11-29",
@@ -2809,7 +2809,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2845,7 +2845,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2879,7 +2879,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2914,7 +2914,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -3015,7 +3015,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.ontreasure.com/events/hobby-con-vaughan-night-market-december-8-12082026",
       "verified_at": "2026-11-25",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-06",
       "description": "A Tuesday-evening trading-card night market. HobbyCon's OnTreasure listing \"HOBBY CON VAUGHAN NIGHT MARKET DECEMBER 8\" (opened November 25, 2026) confirms Tuesday December 8, 2026 in Vaughan. The venue, hours, admission and table prices were not readable on the page; HobbyCon's November 3 Vaughan night market was at Venu Event Space, 4-9 pm, but that is not confirmed for this date, so check with the organizer."
     },
     {
@@ -3120,9 +3120,9 @@
     },
     {
       "province": "Ontario",
-      "venue": "Venue TBA",
-      "address": "",
-      "venue_pending": true,
+      "venue": "Era Event Venue",
+      "address": "2496 Bristol Circle, Oakville, ON L6H 5S1",
+      "venue_pending": false,
       "start_time": "",
       "end_time": "",
       "timezone": "America/Toronto",
@@ -3130,8 +3130,8 @@
       "table_fee_cents": -1,
       "table_status": "Unknown",
       "application_deadline": "",
-      "verified_at": "2026-12-04",
-      "last_checked": "2026-12-04",
+      "verified_at": "2026-12-06",
+      "last_checked": "2026-12-06",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3150,7 +3150,7 @@
       ],
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.ontreasure.com/events/hobby-con-oakville-december-13-12132026",
-      "description": "A trading-card and collectibles show. HobbyCon's OnTreasure listing \"HOBBY CON OAKVILLE DECEMBER 13\" (seen in OnTreasure's Ontario event list on December 4, 2026) confirms Sunday December 13, 2026 in Oakville; the event page itself could not be opened, so venue, hours, admission and table prices are not confirmed. Card-show directories (TCDB, sportscardsnearme) list Era Event Venue, 2496 Bristol Circle, 10 am-4 pm, where HobbyCon's November 22 Oakville show was held. Check with the organizer before going."
+      "description": "A trading-card and collectibles show. HobbyCon's OnTreasure listing \"HOBBY CON OAKVILLE DECEMBER 13\" (opened December 6, 2026) confirms Sunday December 13, 2026 at Era Event Venue, Oakville, the venue of HobbyCon's November 22 Oakville show (2496 Bristol Circle). The listing does not state hours, admission or table prices; card-show directories give 10 am-4 pm. Check with the organizer before going."
     },
     {
       "province": "Ontario",
@@ -3165,7 +3165,7 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-06",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3312,7 +3312,41 @@
       "archived": false,
       "last_checked": "2026-12-05",
       "venue_pending": false
+    },
+    {
+      "id": "hobby-con-tcg-expo-mississauga-2027-01-15",
+      "title": "HobbyCon · TCG Expo · Mississauga",
+      "organizer": "HobbyCon",
+      "city": "Mississauga",
+      "province": "Ontario",
+      "venue": "Venue TBA",
+      "address": "",
+      "venue_pending": true,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": -1,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://hobbyconevents.com/vendor-application",
+      "source_url": "https://www.ontreasure.com/events/mississauga-tcg-expo-01152027",
+      "verified_at": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "event_status": "Scheduled",
+      "description": "A three-day trading-card expo. HobbyCon's OnTreasure listing \"HOBBYCON TCG EXPO JAN 15-17\" (opened December 6, 2026) confirms Friday January 15 – Sunday January 17, 2027 in Mississauga (\"three incredible days dedicated to trading cards\"). The listing does not state the venue, hours, admission or table prices; card-show directories name the Mississauga Convention Centre, but that is unconfirmed. Check with the organizer before going.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-05-2"
+  "catalogue_revision": "2026-12-06-1"
 }
