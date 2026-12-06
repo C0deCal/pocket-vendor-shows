@@ -3256,7 +3256,63 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false
+    },
+    {
+      "id": "sport-card-expo-toronto-2027-04-29",
+      "title": "Sport Card Expo · Toronto · Spring 2027",
+      "organizer": "Sport Card & Memorabilia Expo",
+      "city": "Mississauga",
+      "province": "Ontario",
+      "address": "6900 Airport Rd, Mississauga, ON L4V 1E8",
+      "venue": "The International Centre",
+      "start_date": "2027-04-29",
+      "end_date": "2027-05-02",
+      "start_time": "16:00",
+      "end_time": "17:00",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Sports",
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": 2500,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://sportcardexpotoronto.com/dealers/",
+      "source_url": "https://sportcardexpotoronto.com/",
+      "verified_at": "2026-12-05",
+      "event_status": "Scheduled",
+      "description": "Four-day sports card and memorabilia expo that also covers Pokemon/TCG, held in Halls 1-4. Public hours: Thursday 16:00–20:00; Friday 11:00–20:00; Saturday 10:00–18:00; Sunday 10:00–17:00. VIP ticketholders get early entry; 3-day passholders enter 1 h early Friday and 30 min early Saturday and Sunday. Admission C$25 at the door; online tickets and floorplan 'coming soon'. Dealer table fees not published.",
+      "daily_hours": [
+        {
+          "date": "2027-04-29",
+          "start": "16:00",
+          "end": "20:00"
+        },
+        {
+          "date": "2027-04-30",
+          "start": "11:00",
+          "end": "20:00"
+        },
+        {
+          "date": "2027-05-01",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-05-02",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false,
+      "last_checked": "2026-12-05",
+      "venue_pending": false
     }
   ],
-  "catalogue_revision": "2026-12-05-1"
+  "catalogue_revision": "2026-12-05-2"
 }
