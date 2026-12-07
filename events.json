@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1586,7 +1586,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "ancaster-toy-collectibles-expo-2026-12-13",
@@ -1618,7 +1618,7 @@
       "setup_time": "06:30",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-10-24",
+      "last_checked": "2026-12-07",
       "venue_pending": false
     },
     {
@@ -1660,7 +1660,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "collectfinity-vaughan-2026-12-19",
@@ -1693,7 +1693,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "card-yard-mississauga-dixie-2026-12-19",
@@ -1811,7 +1811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -1836,11 +1836,11 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "vendor_url": "https://hobbyconevents.com/vendor-application",
-      "source_url": "https://hobbyconevents.com/events-schedule",
+      "source_url": "https://www.eventbrite.ca/e/hobby-con-markham-december-27-tickets-2006034014739",
       "schedule_poster_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1024,fit=crop/mjE7OXWJovtG6qa9/copy-of-copy-of-talking-vendor-application-6-iT1njszpujhOtj6T.jpg",
-      "verified_at": "2026-10-20",
+      "verified_at": "2026-12-07",
       "event_status": "Scheduled",
-      "description": "A free-entry Pokemon and collectibles show on HobbyCon's official 2026 schedule. Use the vendor application to request this date. Table prices, availability and booking opening date are not published.",
+      "description": "A free-entry Pokemon and collectibles show on HobbyCon's official 2026 schedule. Use the vendor application to request this date. Table prices, availability and booking opening date are not published. HobbyCon's own Eventbrite listing \"HOBBY CON MARKHAM DECEMBER 27\" (event 2006034014739, seen in Eventbrite's Whitby Pokémon search on December 7, 2026) confirms Sunday December 27, 10 am, at New Jaasmin Banquet Hall and Convention Centre.",
       "daily_hours": [],
       "parking": "",
       "setup_time": "",
@@ -1852,7 +1852,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "pop-culture-canada-oshawa-comicon-2026-12-27",
@@ -2659,7 +2659,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "id": "nace-mississauga-2026-12-19",
       "title": "NACE · Grand Victorian Card Show · December",
       "organizer": "North American Card Exchange",
@@ -2745,7 +2745,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-06"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "collectors-clash-vaughan-2026-11-29",
@@ -2847,7 +2847,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "venue_pending": false
     },
     {
@@ -2881,7 +2881,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "venue_pending": false
     },
     {
@@ -3017,7 +3017,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006029596524",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "description": "A Tuesday-evening Pokémon/TCG trade night market. HobbyCon's Eventbrite listing \"Hobby Con Vaughan DECEMBER 8 NIGHT MARKET: Pokémon/TCG Trade Show\" (event 2006029596524, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Tuesday December 8, 2026, 4 pm, at Venu Event Space, Vaughan; HobbyCon's OnTreasure listing also confirms the date. Closing time, admission and table prices were not readable, so check with the organizer."
     },
     {
@@ -3133,7 +3133,7 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3340,7 +3340,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006034122060",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "event_status": "Scheduled",
       "description": "A three-day trading-card expo. HobbyCon's Eventbrite listing \"Hobby Con TCG Expo Mississauga – FREE Entry & Parking | January 15-17\" (event 2006034122060, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15 – Sunday January 17, 2027 at the Mississauga Convention Centre, opening Friday at 4 pm, with free entry and parking; HobbyCon's OnTreasure listing (mississauga-tcg-expo-01152027) also confirms the dates. Saturday/Sunday hours, the street address and table prices are not confirmed, so check with the organizer.",
       "daily_hours": [],
@@ -3374,7 +3374,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006033909424",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "event_status": "Scheduled",
       "description": "A free Pokémon and TCG show. HobbyCon's Eventbrite listing \"FREE Pokémon & TCG Show - Hobby Con Etobicoke December 26\" (event 2006033909424, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Saturday December 26, 2026, 10 am, at Tridence Banquet & Conference Centre (same venue as HobbyCon's November 21 Etobicoke show). The event page itself could not be opened, so closing time, parking and table prices are not confirmed.",
       "daily_hours": [],
@@ -3408,7 +3408,7 @@
       "vendor_url": "https://www.eventbrite.ca/e/2006043346651",
       "source_url": "https://www.eventbrite.ca/e/2006043346651",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-07",
       "event_status": "Scheduled",
       "description": "The first 2027 edition of the Shiny Cardboard Expo (its November 14, 2026 show had Pokémon, One Piece, Dragon Ball and other TCG vendors). The organizer's Eventbrite listing \"Shiny Cardboard Expo - 2027 Opening Show\" (event 2006043346651, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15, 2027, 10 am, at Lansing United Church, North York. The event page could not be opened, so the street address, closing time, admission, games covered and table prices are not confirmed.",
       "daily_hours": [],
@@ -3452,5 +3452,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-06-2"
+  "catalogue_revision": "2026-12-07-1"
 }
