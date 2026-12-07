@@ -1766,7 +1766,8 @@
       "popularity": "Unknown",
       "popularity_note": "",
       "popularity_source_url": "",
-      "demand_history": []
+      "demand_history": [],
+      "last_checked": "2026-12-06"
     },
     {
       "id": "greater-toronto-north-york-2026-12-27",
@@ -1850,7 +1851,8 @@
       "popularity": "Unknown",
       "popularity_note": "",
       "popularity_source_url": "",
-      "demand_history": []
+      "demand_history": [],
+      "last_checked": "2026-12-06"
     },
     {
       "id": "pop-culture-canada-oshawa-comicon-2026-12-27",
@@ -1883,7 +1885,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2166,7 +2168,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2426,7 +2428,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -2460,7 +2462,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "venue_pending": false
     },
     {
@@ -3000,12 +3002,12 @@
       "title": "HobbyCon · Night Market · Vaughan",
       "organizer": "HobbyCon",
       "city": "Vaughan",
-      "venue": "Venue TBA",
-      "address": "",
-      "venue_pending": true,
+      "venue": "Venu Event Space",
+      "address": "2800 Highway 7, Vaughan, ON L4K 1W8",
+      "venue_pending": false,
       "start_date": "2026-12-08",
       "end_date": "2026-12-08",
-      "start_time": "",
+      "start_time": "16:00",
       "end_time": "",
       "categories": [
         "Pokemon",
@@ -3013,10 +3015,10 @@
       ],
       "admission_cents": -1,
       "vendor_url": "https://hobbyconevents.com/vendor-application",
-      "source_url": "https://www.ontreasure.com/events/hobby-con-vaughan-night-market-december-8-12082026",
-      "verified_at": "2026-11-25",
+      "source_url": "https://www.eventbrite.ca/e/2006029596524",
+      "verified_at": "2026-12-06",
       "last_checked": "2026-12-06",
-      "description": "A Tuesday-evening trading-card night market. HobbyCon's OnTreasure listing \"HOBBY CON VAUGHAN NIGHT MARKET DECEMBER 8\" (opened November 25, 2026) confirms Tuesday December 8, 2026 in Vaughan. The venue, hours, admission and table prices were not readable on the page; HobbyCon's November 3 Vaughan night market was at Venu Event Space, 4-9 pm, but that is not confirmed for this date, so check with the organizer."
+      "description": "A Tuesday-evening Pokémon/TCG trade night market. HobbyCon's Eventbrite listing \"Hobby Con Vaughan DECEMBER 8 NIGHT MARKET: Pokémon/TCG Trade Show\" (event 2006029596524, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Tuesday December 8, 2026, 4 pm, at Venu Event Space, Vaughan; HobbyCon's OnTreasure listing also confirms the date. Closing time, admission and table prices were not readable, so check with the organizer."
     },
     {
       "province": "Ontario",
@@ -3123,10 +3125,10 @@
       "venue": "Era Event Venue",
       "address": "2496 Bristol Circle, Oakville, ON L6H 5S1",
       "venue_pending": false,
-      "start_time": "",
+      "start_time": "10:00",
       "end_time": "",
       "timezone": "America/Toronto",
-      "admission_cents": -1,
+      "admission_cents": 0,
       "table_fee_cents": -1,
       "table_status": "Unknown",
       "application_deadline": "",
@@ -3150,7 +3152,7 @@
       ],
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.ontreasure.com/events/hobby-con-oakville-december-13-12132026",
-      "description": "A trading-card and collectibles show. HobbyCon's OnTreasure listing \"HOBBY CON OAKVILLE DECEMBER 13\" (opened December 6, 2026) confirms Sunday December 13, 2026 at Era Event Venue, Oakville, the venue of HobbyCon's November 22 Oakville show (2496 Bristol Circle). The listing does not state hours, admission or table prices; card-show directories give 10 am-4 pm. Check with the organizer before going."
+      "description": "A trading-card and collectibles show. HobbyCon's OnTreasure listing \"HOBBY CON OAKVILLE DECEMBER 13\" (opened December 6, 2026) confirms Sunday December 13, 2026 at Era Event Venue, Oakville, the venue of HobbyCon's November 22 Oakville show (2496 Bristol Circle). The listing does not state hours, admission or table prices; card-show directories give 10 am-4 pm. Check with the organizer before going. HobbyCon's Eventbrite listing \"Hobby Con Oakville: Free Trading Card & Collectibles Event | DECEMBER 13\" (event 2006030261513, seen December 6, 2026) gives a 10 am start at Era Event Venue and free entry."
     },
     {
       "province": "Ontario",
@@ -3319,12 +3321,80 @@
       "organizer": "HobbyCon",
       "city": "Mississauga",
       "province": "Ontario",
-      "venue": "Venue TBA",
+      "venue": "Mississauga Convention Centre",
       "address": "",
-      "venue_pending": true,
+      "venue_pending": false,
       "start_date": "2027-01-15",
       "end_date": "2027-01-17",
-      "start_time": "",
+      "start_time": "16:00",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://hobbyconevents.com/vendor-application",
+      "source_url": "https://www.eventbrite.ca/e/2006034122060",
+      "verified_at": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "event_status": "Scheduled",
+      "description": "A three-day trading-card expo. HobbyCon's Eventbrite listing \"Hobby Con TCG Expo Mississauga – FREE Entry & Parking | January 15-17\" (event 2006034122060, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15 – Sunday January 17, 2027 at the Mississauga Convention Centre, opening Friday at 4 pm, with free entry and parking; HobbyCon's OnTreasure listing (mississauga-tcg-expo-01152027) also confirms the dates. Saturday/Sunday hours, the street address and table prices are not confirmed, so check with the organizer.",
+      "daily_hours": [],
+      "parking": "Free parking",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
+    },
+    {
+      "id": "hobby-con-etobicoke-2026-12-26",
+      "title": "HobbyCon · Etobicoke · Boxing Day",
+      "organizer": "HobbyCon",
+      "city": "Toronto",
+      "province": "Ontario",
+      "venue": "Tridence Banquet & Conference Centre",
+      "address": "145 Evans Ave. #200, Toronto, ON M8Z 5X8",
+      "venue_pending": false,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "start_time": "10:00",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://hobbyconevents.com/vendor-application",
+      "source_url": "https://www.eventbrite.ca/e/2006033909424",
+      "verified_at": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "event_status": "Scheduled",
+      "description": "A free Pokémon and TCG show. HobbyCon's Eventbrite listing \"FREE Pokémon & TCG Show - Hobby Con Etobicoke December 26\" (event 2006033909424, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Saturday December 26, 2026, 10 am, at Tridence Banquet & Conference Centre (same venue as HobbyCon's November 21 Etobicoke show). The event page itself could not be opened, so closing time, parking and table prices are not confirmed.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
+    },
+    {
+      "id": "shiny-cardboard-north-york-2027-01-15",
+      "title": "Shiny Cardboard Expo · 2027 Opening Show",
+      "organizer": "Shiny Cardboard Expo",
+      "city": "North York",
+      "province": "Ontario",
+      "venue": "Lansing United Church",
+      "address": "",
+      "venue_pending": false,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "start_time": "10:00",
       "end_time": "",
       "timezone": "America/Toronto",
       "categories": [
@@ -3335,12 +3405,46 @@
       "table_fee_cents": -1,
       "table_status": "Unknown",
       "application_deadline": "",
-      "vendor_url": "https://hobbyconevents.com/vendor-application",
-      "source_url": "https://www.ontreasure.com/events/mississauga-tcg-expo-01152027",
+      "vendor_url": "https://www.eventbrite.ca/e/2006043346651",
+      "source_url": "https://www.eventbrite.ca/e/2006043346651",
       "verified_at": "2026-12-06",
       "last_checked": "2026-12-06",
       "event_status": "Scheduled",
-      "description": "A three-day trading-card expo. HobbyCon's OnTreasure listing \"HOBBYCON TCG EXPO JAN 15-17\" (opened December 6, 2026) confirms Friday January 15 – Sunday January 17, 2027 in Mississauga (\"three incredible days dedicated to trading cards\"). The listing does not state the venue, hours, admission or table prices; card-show directories name the Mississauga Convention Centre, but that is unconfirmed. Check with the organizer before going.",
+      "description": "The first 2027 edition of the Shiny Cardboard Expo (its November 14, 2026 show had Pokémon, One Piece, Dragon Ball and other TCG vendors). The organizer's Eventbrite listing \"Shiny Cardboard Expo - 2027 Opening Show\" (event 2006043346651, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15, 2027, 10 am, at Lansing United Church, North York. The event page could not be opened, so the street address, closing time, admission, games covered and table prices are not confirmed.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
+    },
+    {
+      "id": "mewtopia-oakville-2026-12-19",
+      "title": "Mewtopia Card Show · Oakville Edition",
+      "organizer": "Mewtopia",
+      "city": "Oakville",
+      "province": "Ontario",
+      "venue": "Venue TBA",
+      "address": "",
+      "venue_pending": true,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://www.ontreasure.com/events/mewtopia-card-show-oakville-edition-12192026",
+      "source_url": "https://www.ontreasure.com/events/mewtopia-card-show-oakville-edition-12192026",
+      "verified_at": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "event_status": "Scheduled",
+      "description": "A free-entry Pokémon, collectibles and art card show. Mewtopia's OnTreasure listing \"Mewtopia Card Show Oakville Edition!\" (opened December 6, 2026) confirms Saturday December 19, 2026 in Oakville, \"FREE ENTRY\" and \"150+ tables\". The listing text does not give the venue or hours; Visit Oakville and directories name OE Banquet & Conference Centre, 2245 Speers Rd, 11 am-6 pm, but that is not confirmed by the organizer, so check before going.",
       "daily_hours": [],
       "parking": "",
       "setup_time": "",
@@ -3348,5 +3452,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-06-1"
+  "catalogue_revision": "2026-12-06-2"
 }
