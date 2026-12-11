@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1586,7 +1586,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "ancaster-toy-collectibles-expo-2026-12-13",
@@ -1618,7 +1618,7 @@
       "setup_time": "06:30",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-11",
       "venue_pending": false
     },
     {
@@ -1660,7 +1660,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "collectfinity-vaughan-2026-12-19",
@@ -1693,7 +1693,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "card-yard-mississauga-dixie-2026-12-19",
@@ -1725,7 +1725,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "venue_pending": false
     },
     {
@@ -1767,7 +1767,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "greater-toronto-north-york-2026-12-27",
@@ -1811,7 +1811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -1852,7 +1852,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "pop-culture-canada-oshawa-comicon-2026-12-27",
@@ -2394,7 +2394,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "venue_pending": false
     },
     {
@@ -2659,7 +2659,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "id": "nace-mississauga-2026-12-19",
       "title": "NACE · Grand Victorian Card Show · December",
       "organizer": "North American Card Exchange",
@@ -2745,7 +2745,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "collectors-clash-vaughan-2026-11-29",
@@ -2847,7 +2847,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "venue_pending": false
     },
     {
@@ -3133,7 +3133,7 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3167,7 +3167,7 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3214,7 +3214,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-10",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3250,7 +3250,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-31",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3340,7 +3340,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006034122060",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "A three-day trading-card expo. HobbyCon's Eventbrite listing \"Hobby Con TCG Expo Mississauga – FREE Entry & Parking | January 15-17\" (event 2006034122060, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15 – Sunday January 17, 2027 at the Mississauga Convention Centre, opening Friday at 4 pm, with free entry and parking; HobbyCon's OnTreasure listing (mississauga-tcg-expo-01152027) also confirms the dates. Saturday/Sunday hours, the street address and table prices are not confirmed, so check with the organizer.",
       "daily_hours": [],
@@ -3374,7 +3374,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006033909424",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "A free Pokémon and TCG show. HobbyCon's Eventbrite listing \"FREE Pokémon & TCG Show - Hobby Con Etobicoke December 26\" (event 2006033909424, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Saturday December 26, 2026, 10 am, at Tridence Banquet & Conference Centre (same venue as HobbyCon's November 21 Etobicoke show). The event page itself could not be opened, so closing time, parking and table prices are not confirmed.",
       "daily_hours": [],
@@ -3442,7 +3442,7 @@
       "vendor_url": "https://www.ontreasure.com/events/mewtopia-card-show-oakville-edition-12192026",
       "source_url": "https://www.ontreasure.com/events/mewtopia-card-show-oakville-edition-12192026",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "A free-entry Pokémon, collectibles and art card show. Mewtopia's OnTreasure listing \"Mewtopia Card Show Oakville Edition!\" (opened December 6, 2026) confirms Saturday December 19, 2026 in Oakville, \"FREE ENTRY\" and \"150+ tables\". The listing text does not give the venue or hours; Visit Oakville and directories name OE Banquet & Conference Centre, 2245 Speers Rd, 11 am-6 pm, but that is not confirmed by the organizer, so check before going.",
       "daily_hours": [],
@@ -3485,7 +3485,77 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false
+    },
+    {
+      "id": "ancaster-toy-collectibles-expo-2026-12-26",
+      "title": "Ancaster Toy & Collectibles Expo · Boxing Day",
+      "organizer": "CollectorShows.ca",
+      "city": "Hamilton",
+      "province": "Ontario",
+      "venue": "Ancaster Fairgrounds",
+      "address": "630 Trinity Road South, Ancaster, ON L0R 1R0",
+      "venue_pending": false,
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "start_time": "09:30",
+      "end_time": "14:30",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "Mixed"
+      ],
+      "admission_cents": 500,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://collectorshows.ca/events/saturday-december-26th-the-ancaster-toy-collectibles-expo-boxing-day-show/",
+      "source_url": "https://collectorshows.ca/events/saturday-december-26th-the-ancaster-toy-collectibles-expo-boxing-day-show/",
+      "verified_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "event_status": "Scheduled",
+      "description": "The organizer's page (read December 11, 2026) confirms Saturday December 26, 2026, 9:30 am–2:30 pm at the Ancaster Fairgrounds, with over 165 vendor tables including recent and vintage sports and non-sport cards, Pokémon, Magic: The Gathering and Yu-Gi-Oh! among toys and collectibles. Cash admission at the door: $10 early bird (9:30–10:30), $5 general (10:30–1:00), $3 late (1:00–2:30), 12 and under free. Free parking. Tables: contact the organizer.",
+      "daily_hours": [],
+      "parking": "Free parking",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
+    },
+    {
+      "id": "ancaster-sports-card-pokemon-tcg-show-2027-02-14",
+      "title": "Ancaster Sports Card, Comic & Pokémon TCG Show",
+      "organizer": "CollectorShows.ca",
+      "city": "Hamilton",
+      "province": "Ontario",
+      "venue": "Ancaster Fairgrounds",
+      "address": "630 Trinity Road South, Ancaster, ON L0R 1R0",
+      "venue_pending": false,
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "start_time": "09:30",
+      "end_time": "14:30",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "Mixed"
+      ],
+      "admission_cents": 500,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://collectorshows.ca/events/sunday-february-14th-the-ancaster-sports-card-comic-and-pokemon-tcg-show/",
+      "source_url": "https://collectorshows.ca/events/sunday-february-14th-the-ancaster-sports-card-comic-and-pokemon-tcg-show/",
+      "verified_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "event_status": "Scheduled",
+      "description": "The organizer's page (read December 11, 2026) confirms Sunday February 14, 2027, 9:30 am–2:30 pm at the Ancaster Fairgrounds: sports and non-sport cards, sports memorabilia, comics, Pokémon cards and other TCGs (Magic, Lorcana, One Piece, Dragon Ball, Yu-Gi-Oh!), sealed and graded product. The organizer also lists an 'Ancaster Pokemon and TCG Show' the same day at the same fairgrounds. Cash admission at the door: $10 early (9:30–10:30), $5 general (10:30–1:00), $3 late (1:00–2:30), 12 and under free. Free parking. Tables: Duane, 226-559-7400.",
+      "daily_hours": [],
+      "parking": "Free parking",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-10-1"
+  "catalogue_revision": "2026-12-11-1"
 }
