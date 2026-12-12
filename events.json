@@ -3408,7 +3408,7 @@
       "vendor_url": "https://www.eventbrite.ca/e/2006043346651",
       "source_url": "https://www.eventbrite.ca/e/2006043346651",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "The first 2027 edition of the Shiny Cardboard Expo (its November 14, 2026 show had Pokémon, One Piece, Dragon Ball and other TCG vendors). The organizer's Eventbrite listing \"Shiny Cardboard Expo - 2027 Opening Show\" (event 2006043346651, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15, 2027, 10 am, at Lansing United Church, North York. The event page could not be opened, so the street address, closing time, admission, games covered and table prices are not confirmed. Check on December 10, 2026: the Eventbrite date field still shows Friday January 15, 10 am-12 pm, but the event description (as mirrored by oazis.app) says the 3rd expo is on January 23rd, 2027 at Lansing United Church (49 Bogert Ave), 11 am-5 pm, and directories also list January 23. The date is unconfirmed; check the organizer's page before going.",
       "daily_hours": [],
@@ -3477,7 +3477,7 @@
       "vendor_url": "",
       "source_url": "https://www.eventbrite.ca/e/hobbyverse-expo-x-nace-collab-edition-show-tickets-2006312337209",
       "verified_at": "2026-12-10",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "event_status": "Scheduled",
       "description": "Joint card show by HobbyVerse Expo and NACE (North American Card Exchange). HobbyVerse Expo's Eventbrite organizer page (read December 10, 2026) lists \"HobbyVerse Expo x NACE Collab Edition Show\" on Saturday January 23, 2027, 11 am, at Bellvue, Vaughan, priced Free, \"and 1 more\" date that the page does not show (directories list January 23-24). Closing time, the second day and the exact address are not yet confirmed; NACE's earlier Bellvue show was at Bellvue Manor, 8083 Jane Street, Concord. Check the organizer before going.",
       "daily_hours": [],
@@ -3557,5 +3557,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-11-1"
+  "catalogue_revision": "2026-12-11-2"
 }
