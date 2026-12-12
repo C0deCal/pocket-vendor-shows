@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1586,7 +1586,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "ancaster-toy-collectibles-expo-2026-12-13",
@@ -1660,7 +1660,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "collectfinity-vaughan-2026-12-19",
@@ -1693,7 +1693,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "card-yard-mississauga-dixie-2026-12-19",
@@ -1767,7 +1767,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "greater-toronto-north-york-2026-12-27",
@@ -1811,7 +1811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -1852,7 +1852,7 @@
       "popularity_note": "",
       "popularity_source_url": "",
       "demand_history": [],
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "pop-culture-canada-oshawa-comicon-2026-12-27",
@@ -1885,7 +1885,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -2168,7 +2168,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -2394,7 +2394,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -2428,7 +2428,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -2462,7 +2462,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -2745,7 +2745,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-12"
     },
     {
       "id": "collectors-clash-vaughan-2026-11-29",
@@ -2847,7 +2847,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -3167,7 +3167,7 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3214,7 +3214,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-10",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3250,7 +3250,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-31",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3312,7 +3312,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -3340,7 +3340,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006034122060",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "description": "A three-day trading-card expo. HobbyCon's Eventbrite listing \"Hobby Con TCG Expo Mississauga – FREE Entry & Parking | January 15-17\" (event 2006034122060, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15 – Sunday January 17, 2027 at the Mississauga Convention Centre, opening Friday at 4 pm, with free entry and parking; HobbyCon's OnTreasure listing (mississauga-tcg-expo-01152027) also confirms the dates. Saturday/Sunday hours, the street address and table prices are not confirmed, so check with the organizer.",
       "daily_hours": [],
@@ -3374,7 +3374,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006033909424",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "description": "A free Pokémon and TCG show. HobbyCon's Eventbrite listing \"FREE Pokémon & TCG Show - Hobby Con Etobicoke December 26\" (event 2006033909424, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Saturday December 26, 2026, 10 am, at Tridence Banquet & Conference Centre (same venue as HobbyCon's November 21 Etobicoke show). The event page itself could not be opened, so closing time, parking and table prices are not confirmed.",
       "daily_hours": [],
@@ -3408,7 +3408,7 @@
       "vendor_url": "https://www.eventbrite.ca/e/2006043346651",
       "source_url": "https://www.eventbrite.ca/e/2006043346651",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "description": "The first 2027 edition of the Shiny Cardboard Expo (its November 14, 2026 show had Pokémon, One Piece, Dragon Ball and other TCG vendors). The organizer's Eventbrite listing \"Shiny Cardboard Expo - 2027 Opening Show\" (event 2006043346651, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15, 2027, 10 am, at Lansing United Church, North York. The event page could not be opened, so the street address, closing time, admission, games covered and table prices are not confirmed. Check on December 10, 2026: the Eventbrite date field still shows Friday January 15, 10 am-12 pm, but the event description (as mirrored by oazis.app) says the 3rd expo is on January 23rd, 2027 at Lansing United Church (49 Bogert Ave), 11 am-5 pm, and directories also list January 23. The date is unconfirmed; check the organizer's page before going.",
       "daily_hours": [],
@@ -3477,7 +3477,7 @@
       "vendor_url": "",
       "source_url": "https://www.eventbrite.ca/e/hobbyverse-expo-x-nace-collab-edition-show-tickets-2006312337209",
       "verified_at": "2026-12-10",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "description": "Joint card show by HobbyVerse Expo and NACE (North American Card Exchange). HobbyVerse Expo's Eventbrite organizer page (read December 10, 2026) lists \"HobbyVerse Expo x NACE Collab Edition Show\" on Saturday January 23, 2027, 11 am, at Bellvue, Vaughan, priced Free, \"and 1 more\" date that the page does not show (directories list January 23-24). Closing time, the second day and the exact address are not yet confirmed; NACE's earlier Bellvue show was at Bellvue Manor, 8083 Jane Street, Concord. Check the organizer before going.",
       "daily_hours": [],
@@ -3557,5 +3557,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-11-2"
+  "catalogue_revision": "2026-12-12-1"
 }
