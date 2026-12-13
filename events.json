@@ -2292,7 +2292,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -2659,7 +2659,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "id": "nace-mississauga-2026-12-19",
       "title": "NACE · Grand Victorian Card Show · December",
       "organizer": "North American Card Exchange",
@@ -2811,7 +2811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "venue_pending": false
     },
     {
@@ -3133,7 +3133,7 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "event_status": "Scheduled",
       "daily_hours": [],
       "parking": "",
@@ -3557,5 +3557,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-12-1"
+  "catalogue_revision": "2026-12-12-2"
 }
