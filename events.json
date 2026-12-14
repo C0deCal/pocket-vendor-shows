@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-14",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -3557,5 +3557,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-13-2"
+  "catalogue_revision": "2026-12-14-1"
 }
