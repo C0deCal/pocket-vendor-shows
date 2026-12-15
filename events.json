@@ -1885,7 +1885,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-14",
       "venue_pending": false
     },
     {
@@ -2394,7 +2394,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-14",
       "venue_pending": false
     },
     {
@@ -2811,7 +2811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-14",
       "venue_pending": false
     },
     {
@@ -3214,7 +3214,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-10",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3250,7 +3250,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-31",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3312,7 +3312,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "venue_pending": false
     },
     {
@@ -3512,7 +3512,7 @@
       "vendor_url": "https://collectorshows.ca/events/saturday-december-26th-the-ancaster-toy-collectibles-expo-boxing-day-show/",
       "source_url": "https://collectorshows.ca/events/saturday-december-26th-the-ancaster-toy-collectibles-expo-boxing-day-show/",
       "verified_at": "2026-12-11",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-14",
       "event_status": "Scheduled",
       "description": "The organizer's page (read December 11, 2026) confirms Saturday December 26, 2026, 9:30 am–2:30 pm at the Ancaster Fairgrounds, with over 165 vendor tables including recent and vintage sports and non-sport cards, Pokémon, Magic: The Gathering and Yu-Gi-Oh! among toys and collectibles. Cash admission at the door: $10 early bird (9:30–10:30), $5 general (10:30–1:00), $3 late (1:00–2:30), 12 and under free. Free parking. Tables: contact the organizer.",
       "daily_hours": [],
@@ -3547,7 +3547,7 @@
       "vendor_url": "https://collectorshows.ca/events/sunday-february-14th-the-ancaster-sports-card-comic-and-pokemon-tcg-show/",
       "source_url": "https://collectorshows.ca/events/sunday-february-14th-the-ancaster-sports-card-comic-and-pokemon-tcg-show/",
       "verified_at": "2026-12-11",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-14",
       "event_status": "Scheduled",
       "description": "The organizer's page (read December 11, 2026) confirms Sunday February 14, 2027, 9:30 am–2:30 pm at the Ancaster Fairgrounds: sports and non-sport cards, sports memorabilia, comics, Pokémon cards and other TCGs (Magic, Lorcana, One Piece, Dragon Ball, Yu-Gi-Oh!), sealed and graded product. The organizer also lists an 'Ancaster Pokemon and TCG Show' the same day at the same fairgrounds. Cash admission at the door: $10 early (9:30–10:30), $5 general (10:30–1:00), $3 late (1:00–2:30), 12 and under free. Free parking. Tables: Duane, 226-559-7400.",
       "daily_hours": [],
@@ -3555,7 +3555,77 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false
+    },
+    {
+      "id": "ancaster-toy-collectibles-expo-family-day-2027-02-15",
+      "title": "Ancaster Toy & Collectibles Expo · Family Day",
+      "organizer": "CollectorShows.ca",
+      "city": "Hamilton",
+      "province": "Ontario",
+      "venue": "Ancaster Fairgrounds",
+      "address": "630 Trinity Road South, Ancaster, ON L0R 1R0",
+      "venue_pending": false,
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-15",
+      "start_time": "09:30",
+      "end_time": "14:30",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "Mixed"
+      ],
+      "admission_cents": 500,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://collectorshows.ca/events/monday-february-15th-family-day-the-ancaster-toy-collectibles-expo/",
+      "source_url": "https://collectorshows.ca/events/monday-february-15th-family-day-the-ancaster-toy-collectibles-expo/",
+      "verified_at": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "event_status": "Scheduled",
+      "description": "The organizer's page (read December 14, 2026) confirms Monday February 15, 2027 (Family Day), 9:30 am–2:30 pm at the Ancaster Fairgrounds, with over 165 vendor tables including recent and vintage sports and non-sport cards, Pokémon, Magic: The Gathering and Yu-Gi-Oh! among toys and collectibles. Cash admission at the door: $10 early bird (9:30–10:30), $5 general (10:30–1:00), $3 late (1:00–2:30), 12 and under free. Free parking. Tables: contact Duane, 226-559-7400 (prices not published).",
+      "daily_hours": [],
+      "parking": "Free parking",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
+    },
+    {
+      "id": "ancaster-toy-collectibles-expo-2027-03-07",
+      "title": "Ancaster Toy & Collectibles Expo · March",
+      "organizer": "CollectorShows.ca",
+      "city": "Hamilton",
+      "province": "Ontario",
+      "venue": "Ancaster Fairgrounds",
+      "address": "630 Trinity Road South, Ancaster, ON L0R 1R0",
+      "venue_pending": false,
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "start_time": "09:30",
+      "end_time": "14:30",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "Mixed"
+      ],
+      "admission_cents": 500,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://collectorshows.ca/events/sunday-march-7th-the-ancaster-toy-collectibles-expo/",
+      "source_url": "https://collectorshows.ca/events/sunday-march-7th-the-ancaster-toy-collectibles-expo/",
+      "verified_at": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "event_status": "Scheduled",
+      "description": "The organizer's page (read December 14, 2026) confirms Sunday March 7, 2027, 9:30 am–2:30 pm at the Ancaster Fairgrounds, with over 165 vendor tables including recent and vintage sports and non-sport cards, Pokémon, Magic: The Gathering and Yu-Gi-Oh! among toys and collectibles. Cash admission at the door: $10 early bird (9:30–10:30), $5 general (10:30–1:00), $3 late (1:00–2:30), 12 and under free. Free parking. Tables: contact Duane, 226-559-7400 (prices not published).",
+      "daily_hours": [],
+      "parking": "Free parking",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-14-1"
+  "catalogue_revision": "2026-12-14-2"
 }
