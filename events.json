@@ -2292,7 +2292,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "venue_pending": false
     },
     {
@@ -2712,7 +2712,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-11-22"
+      "last_checked": "2026-12-16"
     },
     {
       "id": "uhc-mississauga-2026-12-19",
@@ -2811,7 +2811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-16",
       "venue_pending": false
     },
     {
@@ -3627,5 +3627,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-16-1"
+  "catalogue_revision": "2026-12-16-2"
 }
