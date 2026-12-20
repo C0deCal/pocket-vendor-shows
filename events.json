@@ -2292,7 +2292,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-19",
       "venue_pending": false
     },
     {
@@ -2811,7 +2811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-19",
       "venue_pending": false
     },
     {
@@ -3312,7 +3312,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-19",
       "venue_pending": false
     },
     {
@@ -3627,5 +3627,5 @@
       "archived": false
     }
   ],
-  "catalogue_revision": "2026-12-19-1"
+  "catalogue_revision": "2026-12-19-2"
 }
