@@ -1885,7 +1885,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -2168,7 +2168,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -2394,7 +2394,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -2428,7 +2428,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -2462,7 +2462,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -3657,7 +3657,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -3691,7 +3691,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-22",
       "venue_pending": false
     },
     {
@@ -3729,5 +3729,5 @@
       "venue_pending": false
     }
   ],
-  "catalogue_revision": "2026-12-22-1"
+  "catalogue_revision": "2026-12-22-2"
 }
