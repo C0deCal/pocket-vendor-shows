@@ -1811,7 +1811,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "hobby-con-markham-2026-12-27",
@@ -1931,7 +1931,8 @@
       "parking": "",
       "setup_time": "",
       "is_demo": false,
-      "archived": false
+      "archived": false,
+      "last_checked": "2026-12-24"
     },
     {
       "id": "card-yard-mississauga-2027-01-16",
@@ -1976,7 +1977,8 @@
       "parking": "",
       "setup_time": "",
       "is_demo": false,
-      "archived": false
+      "archived": false,
+      "last_checked": "2026-12-24"
     },
     {
       "id": "true-north-markham-2027-01-16",
@@ -3111,7 +3113,7 @@
       "vendor_url": "",
       "source_url": "https://www.eventbrite.com/e/hobbyverse-expo-new-years-edition-tickets-2005791659849",
       "verified_at": "2026-12-03",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "event_status": "Scheduled",
       "description": "HobbyVerse Expo's New Year's card and collectibles day. The organizer's Eventbrite listing \"HobbyVerse Expo New Years Edition\" (event 2005791659849, marked 'Just added' in Eventbrite's York TCG search on December 3, 2026; the event page itself could not be opened) gives Saturday January 16, 2027, 11 am, at Weplay Centre, Markham. Closing time, admission, address and table prices are not yet confirmed; earlier HobbyVerse shows at WePlay Centre were at 100 Clegg Road. Check the organizer before going.",
       "daily_hours": [],
@@ -3250,7 +3252,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-31",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3793,7 +3795,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "hobby-con-night-market-vaughan-2027-01-05",
@@ -3827,7 +3829,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "hobby-con-brampton-2027-01-09",
@@ -3861,7 +3863,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "hobby-con-night-market-etobicoke-2027-01-13",
@@ -3895,7 +3897,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "hobby-con-etobicoke-2027-01-23",
@@ -3929,7 +3931,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "card-yard-brampton-2027-01-29",
@@ -3962,8 +3964,8 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     }
   ],
-  "catalogue_revision": "2026-12-24-1"
+  "catalogue_revision": "2026-12-24-2"
 }
