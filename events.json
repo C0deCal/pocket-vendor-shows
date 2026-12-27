@@ -3872,12 +3872,12 @@
       "organizer": "HobbyCon",
       "city": "Toronto",
       "province": "Ontario",
-      "venue": "Venue TBA",
+      "venue": "Tridence Banquet & Conference Centre",
       "address": "",
-      "venue_pending": true,
+      "venue_pending": false,
       "start_date": "2027-01-13",
       "end_date": "2027-01-13",
-      "start_time": "",
+      "start_time": "16:00",
       "end_time": "",
       "timezone": "America/Toronto",
       "categories": [
@@ -3889,10 +3889,10 @@
       "table_status": "Unknown",
       "application_deadline": "",
       "vendor_url": "https://hobbyconevents.com/vendor-application",
-      "source_url": "https://www.ontreasure.com/events/hobby-con-etobicoke-night-market-january-13-01132027",
-      "verified_at": "2026-12-23",
+      "source_url": "https://www.eventbrite.ca/e/2007911044987",
+      "verified_at": "2026-12-26",
       "event_status": "Scheduled",
-      "description": "Evening HobbyCon Etobicoke Night Market for buying, selling and trading. HobbyCon's OnTreasure listing (read December 23, 2026) gives Wednesday January 13, 2027 in Toronto but no venue, times or prices. HobbyCon's Etobicoke day shows are at Tridence Banquet & Conference Centre; not confirmed for this night market.",
+      "description": "Evening HobbyCon Etobicoke Night Market for buying, selling and trading. HobbyCon's own Eventbrite listing \"HOBBY CON ETOBICOKE NIGHT MARKET JANUARY 13\" (event 2007911044987, on HobbyCon's Eventbrite organizer page and Eventbrite's Caledon Pokémon card-show search, read December 26, 2026) gives Wednesday January 13, 2027 from 4 pm at the series' Etobicoke venue (spelled \"Trident Banquet & Conference Centre\" there; HobbyCon's other listings spell it Tridence); HobbyCon's OnTreasure listing gives the same date. The detail page could not be opened, so the closing time, admission and table prices are not entered.",
       "daily_hours": [],
       "parking": "",
       "setup_time": "",
@@ -4004,5 +4004,5 @@
       "last_checked": "2026-12-26"
     }
   ],
-  "catalogue_revision": "2026-12-26-1"
+  "catalogue_revision": "2026-12-26-2"
 }
