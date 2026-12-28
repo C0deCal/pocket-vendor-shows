@@ -3393,28 +3393,35 @@
       "city": "North York",
       "province": "Ontario",
       "venue": "Lansing United Church",
-      "address": "",
+      "address": "Bogert Avenue, North York, ON",
       "venue_pending": false,
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
       "start_time": "11:00",
-      "end_time": "",
+      "end_time": "17:00",
       "timezone": "America/Toronto",
       "categories": [
         "Pokemon",
+        "One Piece",
         "Mixed"
       ],
-      "admission_cents": -1,
-      "table_fee_cents": -1,
+      "admission_cents": 0,
+      "table_fee_cents": 12500,
       "table_status": "Unknown",
       "application_deadline": "",
-      "vendor_url": "https://www.eventbrite.ca/e/2006043346651",
-      "source_url": "https://www.eventbrite.ca/e/2006043346651",
-      "verified_at": "2026-12-20",
-      "last_checked": "2026-12-26",
+      "vendor_url": "https://www.ontreasure.com/events/shiny-cardboard-expo-2027-opening-show-01232027/tables",
+      "source_url": "https://www.ontreasure.com/events/shiny-cardboard-expo-2027-opening-show-01232027",
+      "verified_at": "2026-12-27",
+      "last_checked": "2026-12-27",
       "event_status": "Scheduled",
-      "description": "The first 2027 edition of the Shiny Cardboard Expo (its November 14, 2026 show had Pokémon, One Piece, Dragon Ball and other TCG vendors). Moved December 20, 2026 (run 2): the organizer's Eventbrite listing \"Shiny Cardboard Expo - 2027 Opening Show\" (event 2006043346651) now shows Saturday January 23, 2027, 11 am, at Lansing United Church, North York, in two current Eventbrite search pages (York TCG and Caledon card show); it previously showed Friday January 15, 10 am. This matches the event description (as mirrored by oazis.app on December 10, 2026), which gave January 23rd, 2027, 11 am-5 pm, at Lansing United Church (49 Bogert Ave). The event page itself could not be opened, so the closing time, street address, admission and table prices are not entered. The ID keeps the old January 15 date. Check the organizer's page before going.",
-      "daily_hours": [],
+      "description": "The first 2027 edition of the Shiny Cardboard Expo, its third and largest show, at a new venue. The organizer's OnTreasure page (read December 27, 2026) confirms Saturday January 23, 2027, 11 am-5 pm, at Lansing United Church on Bogert Avenue, North York (no street number given; about a one-minute walk from Sheppard-Yonge station, free parking). Free tickets (from C$0); tables from C$125; 21 vendors listed. Vendors buy, sell and trade Pokémon, One Piece, Dragon Ball, Union Arena, comics, custom art and animation cels; giveaway, and mystery packs for the first 50 in line. The same show is also on Eventbrite (event 2006043346651). The ID keeps the old January 15 date.",
+      "daily_hours": [
+        {
+          "date": "2027-01-23",
+          "start": "11:00",
+          "end": "17:00"
+        }
+      ],
       "parking": "",
       "setup_time": "",
       "is_demo": false,
@@ -3967,6 +3974,42 @@
       "last_checked": "2026-12-25"
     },
     {
+      "id": "card-yard-hamilton-2027-01-30",
+      "title": "Card Yard · Eastgate Square · January",
+      "organizer": "Card Yard",
+      "city": "Hamilton",
+      "province": "Ontario",
+      "venue": "Eastgate Square",
+      "address": "75 Centennial Parkway North, Hamilton, ON",
+      "venue_pending": false,
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "One Piece",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": 20000,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://www.ontreasure.com/events/card-yard-in-eastgate-square-01302027/tables",
+      "source_url": "https://www.ontreasure.com/events/card-yard-in-eastgate-square-01302027",
+      "verified_at": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "event_status": "Scheduled",
+      "description": "Card Yard's OnTreasure page (read December 27, 2026) confirms a free-admission mall collectibles show at Eastgate Square, Hamilton, on Saturday-Sunday January 30-31, 2027: Pokémon, sports cards, One Piece, Magic, Yu-Gi-Oh!, comics, video games, toys and memorabilia, with a giveaway. Tables advertised from C$200; confirm the package before booking. Daily hours vary and were not readable from the page, so they are left blank; check the event page before going.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
+    },
+    {
       "id": "mississauga-card-show-2027-01-23",
       "title": "MCS Sports & TCG Cards · January",
       "organizer": "Mississauga Sports Card",
@@ -4003,5 +4046,5 @@
       "last_checked": "2026-12-26"
     }
   ],
-  "catalogue_revision": "2026-12-27-1"
+  "catalogue_revision": "2026-12-27-2"
 }
