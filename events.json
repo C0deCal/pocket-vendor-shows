@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2026-12-31",
+  "checked_at": "2027-01-01",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -1932,7 +1932,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-26"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "card-yard-mississauga-2027-01-16",
@@ -1978,7 +1978,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-26"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "true-north-markham-2027-01-16",
@@ -2325,7 +2325,7 @@
       "source_url": "https://www.ontreasure.com/events/mississauga-card-show-03142027",
       "verified_at": "2026-10-20",
       "event_status": "Scheduled",
-      "description": "Sports cards, Pokemon, One Piece and other TCGs. Table and admission prices are unconfirmed; check the organizer's booking details.",
+      "description": "Sports cards, Pokemon, One Piece and other TCGs. Table and admission prices are unconfirmed; check the organizer's booking details. Note (checked 2027-01-01): this OnTreasure page now shows 'Event not found'; directories list a Mississauga Card Show on Saturday March 6, 2027 instead. Date unconfirmed until the organizer republishes it.",
       "daily_hours": [],
       "parking": "",
       "setup_time": "",
@@ -3114,7 +3114,7 @@
       "vendor_url": "",
       "source_url": "https://www.eventbrite.com/e/hobbyverse-expo-new-years-edition-tickets-2005791659849",
       "verified_at": "2026-12-03",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "HobbyVerse Expo's New Year's card and collectibles day. The organizer's Eventbrite listing \"HobbyVerse Expo New Years Edition\" (event 2005791659849, marked 'Just added' in Eventbrite's York TCG search on December 3, 2026; the event page itself could not be opened) gives Saturday January 16, 2027, 11 am, at Weplay Centre, Markham. Closing time, admission, address and table prices are not yet confirmed; earlier HobbyVerse shows at WePlay Centre were at 100 Clegg Road. Check the organizer before going.",
       "daily_hours": [],
@@ -3217,7 +3217,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-10",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3253,7 +3253,7 @@
       "vendor_url": "https://www.northsidetcg.com/book",
       "source_url": "https://www.northsidetcg.com/shows/2027-01-31",
       "verified_at": "2026-12-04",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "Northside TCG's \"Mississauga Card Show\" inside the hotel: Pokémon, sports cards, One Piece, Yu-Gi-Oh!, MTG and more. The organizer's show page gives 12:00-19:00 and free attendee admission. Vendor tables are first come, first served through northsidetcg.com/book; table prices are not published.",
       "daily_hours": [],
@@ -3315,7 +3315,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -3343,7 +3343,7 @@
       "vendor_url": "https://hobbyconevents.com/vendor-application",
       "source_url": "https://www.eventbrite.ca/e/2006034122060",
       "verified_at": "2026-12-06",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "A three-day trading-card expo. HobbyCon's Eventbrite listing \"Hobby Con TCG Expo Mississauga – FREE Entry & Parking | January 15-17\" (event 2006034122060, seen in Eventbrite's Halton Pokémon search on December 6, 2026) gives Friday January 15 – Sunday January 17, 2027 at the Mississauga Convention Centre, opening Friday at 4 pm, with free entry and parking; HobbyCon's OnTreasure listing (mississauga-tcg-expo-01152027) also confirms the dates. Saturday/Sunday hours, the street address and table prices are not confirmed, so check with the organizer.",
       "daily_hours": [],
@@ -3412,7 +3412,7 @@
       "vendor_url": "https://www.ontreasure.com/events/shiny-cardboard-expo-2027-opening-show-01232027/tables",
       "source_url": "https://www.ontreasure.com/events/shiny-cardboard-expo-2027-opening-show-01232027",
       "verified_at": "2026-12-27",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "The first 2027 edition of the Shiny Cardboard Expo, its third and largest show, at a new venue. The organizer's OnTreasure page (read December 27, 2026) confirms Saturday January 23, 2027, 11 am-5 pm, at Lansing United Church on Bogert Avenue, North York (no street number given; about a one-minute walk from Sheppard-Yonge station, free parking). Free tickets (from C$0); tables from C$125; 21 vendors listed. Vendors buy, sell and trade Pokémon, One Piece, Dragon Ball, Union Arena, comics, custom art and animation cels; giveaway, and mystery packs for the first 50 in line. The same show is also on Eventbrite (event 2006043346651). The ID keeps the old January 15 date.",
       "daily_hours": [
@@ -3487,7 +3487,7 @@
       "vendor_url": "",
       "source_url": "https://www.ontreasure.com/events/nace-free-pokemon-and-sports-card-event-01232027",
       "verified_at": "2026-12-23",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "Joint card show by HobbyVerse Expo and NACE (North American Card Exchange). NACE's OnTreasure listing \"NACE - FREE Pokemon and Sports Card Event\" (read December 23, 2026) gives Saturday January 23 – Sunday January 24, 2027 at Bellvue Banquet Hall, Concord (Vaughan), free entry; HobbyVerse Expo's Eventbrite listing (event 2006312337209) gives Saturday January 23, 11 am, at Bellvue, free, \"and 1 more\" date. Closing time and the exact address are not confirmed (the OnTreasure description text is copied from NACE's November show); NACE's earlier Bellvue show was at Bellvue Manor, 8083 Jane Street, Concord.",
       "daily_hours": [],
@@ -3768,7 +3768,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "hobby-con-mississauga-2027-01-02",
@@ -3802,7 +3802,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "hobby-con-night-market-vaughan-2027-01-05",
@@ -3836,7 +3836,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "hobby-con-brampton-2027-01-09",
@@ -3870,7 +3870,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "hobby-con-night-market-etobicoke-2027-01-13",
@@ -3904,7 +3904,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "hobby-con-etobicoke-2027-01-23",
@@ -3938,7 +3938,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "card-yard-brampton-2027-01-29",
@@ -3971,7 +3971,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-25"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "card-yard-hamilton-2027-01-30",
@@ -4000,7 +4000,7 @@
       "vendor_url": "https://www.ontreasure.com/events/card-yard-in-eastgate-square-01302027/tables",
       "source_url": "https://www.ontreasure.com/events/card-yard-in-eastgate-square-01302027",
       "verified_at": "2026-12-27",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "event_status": "Scheduled",
       "description": "Card Yard's OnTreasure page (read December 27, 2026) confirms a free-admission mall collectibles show at Eastgate Square, Hamilton, on Saturday-Sunday January 30-31, 2027: Pokémon, sports cards, One Piece, Magic, Yu-Gi-Oh!, comics, video games, toys and memorabilia, with a giveaway. Tables advertised from C$200; confirm the package before booking. Daily hours vary and were not readable from the page, so they are left blank; check the event page before going.",
       "daily_hours": [],
@@ -4043,7 +4043,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-26"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "midtown-north-york-2027-02-07",
@@ -4113,8 +4113,8 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31"
+      "last_checked": "2027-01-01"
     }
   ],
-  "catalogue_revision": "2026-12-31-2"
+  "catalogue_revision": "2027-01-01-1"
 }
