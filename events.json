@@ -2170,7 +2170,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "venue_pending": false
     },
     {
@@ -2295,7 +2295,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-31",
       "venue_pending": false
     },
     {
@@ -2397,7 +2397,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-31",
       "venue_pending": false
     },
     {
@@ -2814,7 +2814,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-31",
       "venue_pending": false
     },
     {
@@ -3114,7 +3114,7 @@
       "vendor_url": "",
       "source_url": "https://www.eventbrite.com/e/hobbyverse-expo-new-years-edition-tickets-2005791659849",
       "verified_at": "2026-12-03",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-31",
       "event_status": "Scheduled",
       "description": "HobbyVerse Expo's New Year's card and collectibles day. The organizer's Eventbrite listing \"HobbyVerse Expo New Years Edition\" (event 2005791659849, marked 'Just added' in Eventbrite's York TCG search on December 3, 2026; the event page itself could not be opened) gives Saturday January 16, 2027, 11 am, at Weplay Centre, Markham. Closing time, admission, address and table prices are not yet confirmed; earlier HobbyVerse shows at WePlay Centre were at 100 Clegg Road. Check the organizer before going.",
       "daily_hours": [],
@@ -3412,7 +3412,7 @@
       "vendor_url": "https://www.ontreasure.com/events/shiny-cardboard-expo-2027-opening-show-01232027/tables",
       "source_url": "https://www.ontreasure.com/events/shiny-cardboard-expo-2027-opening-show-01232027",
       "verified_at": "2026-12-27",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "event_status": "Scheduled",
       "description": "The first 2027 edition of the Shiny Cardboard Expo, its third and largest show, at a new venue. The organizer's OnTreasure page (read December 27, 2026) confirms Saturday January 23, 2027, 11 am-5 pm, at Lansing United Church on Bogert Avenue, North York (no street number given; about a one-minute walk from Sheppard-Yonge station, free parking). Free tickets (from C$0); tables from C$125; 21 vendors listed. Vendors buy, sell and trade Pokémon, One Piece, Dragon Ball, Union Arena, comics, custom art and animation cels; giveaway, and mystery packs for the first 50 in line. The same show is also on Eventbrite (event 2006043346651). The ID keeps the old January 15 date.",
       "daily_hours": [
@@ -3487,7 +3487,7 @@
       "vendor_url": "",
       "source_url": "https://www.ontreasure.com/events/nace-free-pokemon-and-sports-card-event-01232027",
       "verified_at": "2026-12-23",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-31",
       "event_status": "Scheduled",
       "description": "Joint card show by HobbyVerse Expo and NACE (North American Card Exchange). NACE's OnTreasure listing \"NACE - FREE Pokemon and Sports Card Event\" (read December 23, 2026) gives Saturday January 23 – Sunday January 24, 2027 at Bellvue Banquet Hall, Concord (Vaughan), free entry; HobbyVerse Expo's Eventbrite listing (event 2006312337209) gives Saturday January 23, 11 am, at Bellvue, free, \"and 1 more\" date. Closing time and the exact address are not confirmed (the OnTreasure description text is copied from NACE's November show); NACE's earlier Bellvue show was at Bellvue Manor, 8083 Jane Street, Concord.",
       "daily_hours": [],
@@ -3768,7 +3768,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-26"
+      "last_checked": "2026-12-31"
     },
     {
       "id": "hobby-con-mississauga-2027-01-02",
@@ -4080,7 +4080,41 @@
       "is_demo": false,
       "archived": false,
       "last_checked": "2026-12-31"
+    },
+    {
+      "id": "hobby-con-vaughan-2027-01-30",
+      "title": "HobbyCon · Vaughan · January",
+      "organizer": "HobbyCon",
+      "city": "Vaughan",
+      "province": "Ontario",
+      "venue": "Venu Event Space",
+      "address": "2800 Highway 7, Vaughan, ON L4K 1W8",
+      "venue_pending": false,
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": "10:00",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": -1,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://hobbyconevents.com/vendor-application",
+      "source_url": "https://www.eventbrite.ca/e/hobby-con-vaughan-january-30-pokemon-cards-tcg-collectibles-convention-tickets-2008257988705",
+      "verified_at": "2026-12-31",
+      "event_status": "Scheduled",
+      "description": "HobbyCon Vaughan daytime show for Pokémon cards, TCGs and collectibles. HobbyCon's own Eventbrite listing \"Hobby Con Vaughan JANUARY 30: Pokémon Cards, TCG & Collectibles Convention\" (event 2008257988705, seen in Eventbrite's York TCG and Brampton Pokémon searches on December 31, 2026) gives Saturday January 30, 2027, 10 am, at Venu Event Space, Vaughan. The detail page could not be opened, so closing time, admission and table prices are not confirmed. Street address is from HobbyCon's earlier listings at the same venue.",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false,
+      "last_checked": "2026-12-31"
     }
   ],
-  "catalogue_revision": "2026-12-31-1"
+  "catalogue_revision": "2026-12-31-2"
 }
