@@ -2170,7 +2170,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -2295,7 +2295,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -2397,7 +2397,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -2431,7 +2431,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -2465,7 +2465,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -2814,7 +2814,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -3666,7 +3666,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -3700,7 +3700,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-01",
       "venue_pending": false
     },
     {
@@ -4114,7 +4114,77 @@
       "is_demo": false,
       "archived": false,
       "last_checked": "2027-01-01"
+    },
+    {
+      "province": "Ontario",
+      "timezone": "America/Toronto",
+      "end_time": "",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "",
+      "verified_at": "2027-01-01",
+      "event_status": "Scheduled",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false,
+      "last_checked": "2027-01-01",
+      "venue_pending": false,
+      "organizer": "North American Card Exchange",
+      "id": "nace-brampton-2027-01-09",
+      "title": "NACE · Grand Empire Card Show · Brampton · January",
+      "city": "Brampton",
+      "venue": "Grand Empire Banquet & Convention Centre",
+      "address": "100 Nexus Avenue, Brampton, ON L6P 3R6",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "start_time": "11:00",
+      "source_url": "https://www.eventbrite.ca/e/free-pokemon-and-sports-card-event-presented-by-nace-tickets-2008311071477",
+      "description": "Free Pokémon and sports-card show by NACE (North American Card Exchange). NACE's Eventbrite listing \"FREE Pokemon and Sports Card Event (presented by NACE)\" (event 2008311071477, seen in Eventbrite's Caledon card-show search on January 1, 2027) gives Saturday January 9, 2027, 11 am, at 100 Nexus Ave, Brampton. The venue name is from NACE's December 6, 2026 listing at the same address. The detail page could not be opened, so closing time, parking and table prices are not confirmed."
+    },
+    {
+      "province": "Ontario",
+      "timezone": "America/Toronto",
+      "end_time": "",
+      "categories": [
+        "Pokemon",
+        "Sports",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "",
+      "verified_at": "2027-01-01",
+      "event_status": "Scheduled",
+      "daily_hours": [],
+      "parking": "",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false,
+      "last_checked": "2027-01-01",
+      "venue_pending": false,
+      "organizer": "North American Card Exchange",
+      "id": "nace-mississauga-2027-01-30",
+      "title": "NACE · Grand Victorian Card Show · January",
+      "city": "Mississauga",
+      "venue": "Grand Victorian Convention Centre",
+      "address": "175 Derry Road East, Mississauga, ON L5T 2Z7",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": "11:00",
+      "source_url": "https://www.eventbrite.ca/e/free-pokemon-and-sports-card-event-presented-by-nace-tickets-2008311098558",
+      "description": "Free Pokémon and sports-card show by NACE (North American Card Exchange). NACE's Eventbrite listing \"FREE Pokemon and Sports Card Event (presented by NACE)\" (event 2008311098558, seen in Eventbrite's Caledon card-show search on January 1, 2027) gives Saturday January 30, 2027, 11 am, at 175 Derry Rd E, Mississauga. The venue name is from NACE's earlier listings at the same address. Directories list January 30-31, but the Eventbrite listing shows one day only. The detail page could not be opened, so closing time, a possible second day, parking and table prices are not confirmed."
     }
   ],
-  "catalogue_revision": "2027-01-01-1"
+  "catalogue_revision": "2027-01-01-2"
 }
