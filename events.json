@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalogue_title": "GTA & Hamilton card shows",
-  "checked_at": "2027-01-01",
+  "checked_at": "2027-01-02",
   "events": [
     {
       "id": "hobby-con-ajax-2026-10-24",
@@ -3315,7 +3315,7 @@
       "setup_time": "",
       "is_demo": false,
       "archived": false,
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "venue_pending": false
     },
     {
@@ -4184,7 +4184,57 @@
       "start_time": "11:00",
       "source_url": "https://www.eventbrite.ca/e/free-pokemon-and-sports-card-event-presented-by-nace-tickets-2008311098558",
       "description": "Free Pokémon and sports-card show by NACE (North American Card Exchange). NACE's Eventbrite listing \"FREE Pokemon and Sports Card Event (presented by NACE)\" (event 2008311098558, seen in Eventbrite's Caledon card-show search on January 1, 2027) gives Saturday January 30, 2027, 11 am, at 175 Derry Rd E, Mississauga. The venue name is from NACE's earlier listings at the same address. Directories list January 30-31, but the Eventbrite listing shows one day only. The detail page could not be opened, so closing time, a possible second day, parking and table prices are not confirmed."
+    },
+    {
+      "id": "hobby-con-tcg-expo-scarborough-2027-02-19",
+      "title": "HobbyCon · TCG Expo · Scarborough",
+      "organizer": "HobbyCon",
+      "city": "Scarborough",
+      "province": "Ontario",
+      "venue": "Scarborough Convention Centre",
+      "address": "20 Torham Pl, Scarborough, ON M1X 0B3",
+      "venue_pending": false,
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-21",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "America/Toronto",
+      "categories": [
+        "Pokemon",
+        "Mixed"
+      ],
+      "admission_cents": 0,
+      "table_fee_cents": -1,
+      "table_status": "Unknown",
+      "application_deadline": "",
+      "vendor_url": "https://hobbyconevents.com/vendor-application",
+      "source_url": "https://www.ontreasure.com/events/scarborough-tcg-expo-feb-1921-02192027",
+      "verified_at": "2027-01-02",
+      "last_checked": "2027-01-02",
+      "event_status": "Scheduled",
+      "description": "A three-day trading-card expo (\"HobbyCon TCG Expo presented by Collectr\"). HobbyCon's own OnTreasure listing \"SCARBOROUGH TCG EXPO FEB 19-21\" (read January 2, 2027) gives Friday February 19 – Sunday February 21, 2027 at the Scarborough Convention Centre, 20 Torham Pl, with free entry and free parking; Friday 3–8 pm, Saturday 10 am–6 pm, Sunday 10 am–4 pm. Tables are listed as starting at $500 (exact table prices not confirmed); vendor bookings go through hobbyconevents.com. Special guests to be announced.",
+      "daily_hours": [
+        {
+          "date": "2027-02-19",
+          "start": "15:00",
+          "end": "20:00"
+        },
+        {
+          "date": "2027-02-20",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-02-21",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "parking": "Free parking",
+      "setup_time": "",
+      "is_demo": false,
+      "archived": false
     }
   ],
-  "catalogue_revision": "2027-01-01-2"
+  "catalogue_revision": "2027-01-02-1"
 }
